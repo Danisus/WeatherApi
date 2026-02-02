@@ -36,10 +36,9 @@ REST API сервис для получения текущей погоды по
 
 
 Запусти docker-compose up -d
-
 Приложение доступно на http://localhost:8080
-Вариант 2 — локально
 
+Вариант 2 — локально
 Укажи API-ключ в application.properties или как env-переменную WEATHER_API_KEY
 Собери и запустиBashmvn clean package
 java -jar target/WeatherApi-0.0.1-SNAPSHOT.jar
